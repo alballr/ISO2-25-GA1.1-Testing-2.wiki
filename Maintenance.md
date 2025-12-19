@@ -62,3 +62,66 @@ Priority levels:
 | Hidden / confusing variable usage | Preventive |   1  | The detected anomalies indicate that variables are defined multiple times without proper use |
 | LawOfDemeter (method chaining)       |  Perfective   |    2     | Refactoring reduces dependencies and eases future changes. |
 | Missing documentation (empty constructor) |  Perfective  |    3     | An undocumented empty constructor reduces code understandability |
+
+# 4. Maintenance Plan
+The maintenance plan we are going to follow is the following:
+
+*Phase 1 – Corrective maintenance*
+
+In this phase we are going to fix the NM_CLASS_NAMING_CONVENTION bug.
+
+*Phase 2 – Preventive maintenance*
+
+In this phase we are going to:
+
+1. Refactor the fare computation logic to eliminate the anomalies related to the fare variable, ensuring each definition is properly used.
+
+2. Review our variable initialization and assignment patterns in order to reduce the risk of logical errors during the execution of the code.
+
+*Phase 3 – Perfective maintenance*
+
+In this phase we are going to:
+
+1. Add missing documentation this includes the Javadoc comments for constructors and methods.
+2. Clean the code to improve readabillity.
+
+# 5. Approval and Schedule
+
+The proposed maintenance plan has been reviewed and approved.
+
+<p><strong>Approval date:</strong> DD/MM/YYYY</p>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; width:100%;">
+  <thead>
+    <tr>
+      <th>Phase</th>
+      <th>Start date</th>
+      <th>End date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Phase 1</td>
+      <td>DD/MM/YYYY</td>
+      <td>DD/MM/YYYY</td>
+    </tr>
+    <tr>
+      <td>Phase 2</td>
+      <td>DD/MM/YYYY</td>
+      <td>DD/MM/YYYY</td>
+    </tr>
+    <tr>
+      <td>Phase 3</td>
+      <td>DD/MM/YYYY</td>
+      <td>DD/MM/YYYY</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr/>
+
+# 6. Conclusion
+
+This diagnostic report identifies critical correctness and maintainability issues within the project. By applying the proposed maintenance plan, the overall software quality, reliability, and maintainability are expected to improve.
+
+A follow-up analysis will be performed after implementing the approved changes to compare the initial and final system states.
